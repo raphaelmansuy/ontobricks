@@ -27,6 +27,8 @@ env:
   # URL of the OntoBricks FastAPI app that this MCP server proxies.
   # Set DEFAULT_APP_ONTOBRICKS_URL in scripts/deploy.config.sh.
   # Defaults to localhost:8000 when empty (local dev only).
+  - name: ONTOBRICKS_URL  # optional
+    value: "https://ontobricks-095-7474647158015570.aws.databricksapps.com"
 
   # ── Connection mode ───────────────────────────────────────────────
   # true  = legacy connection: forward the end user on x-forwarded-* (the

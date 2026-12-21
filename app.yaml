@@ -84,6 +84,8 @@ env:
   # headers only when the Apps proxy identity matches this value (#208).
   # Empty on first-ever deploy (app does not exist yet); the next deploy
   # fills it from ``databricks apps get``.
+  - name: MCP_SP_CLIENT_ID  # optional
+    value: "b8a8dd1e-f87f-4267-8d3c-76ad7f995773"
   # ── Lakebase (optional) ───────────────────────────────────────
   # When the bundle is deployed to a *-lakebase target the DAB binds
   # a `database` resource to this app. Databricks Apps then
