@@ -27,8 +27,6 @@ env:
   # URL of the OntoBricks FastAPI app that this MCP server proxies.
   # Set DEFAULT_APP_ONTOBRICKS_URL in scripts/deploy.config.sh.
   # Defaults to localhost:8000 when empty (local dev only).
-  - name: ONTOBRICKS_URL  # optional
-    value: "https://ontobricks-09x-2508734981122804.aws.databricksapps.com"
 
   # ── Connection mode ───────────────────────────────────────────────
   # true  = legacy connection: forward the end user on x-forwarded-* (the
@@ -43,7 +41,7 @@ env:
   - name: DATABRICKS_SQL_WAREHOUSE_ID
     valueFrom: sql-warehouse
   - name: DATABRICKS_SQL_WAREHOUSE_ID_DEFAULT
-    value: "d2096aa075ad44a3"
+    value: "50b601f08d1a858d"
 
   # ── Lakebase ──────────────────────────────────────────────────────
   # When deployed to a *-lakebase target the DAB binds a ``database``
@@ -51,11 +49,11 @@ env:
   # PGHOST/PGPORT/PGDATABASE/PGUSER/PGAPPNAME/PGSSLMODE — no explicit
   # valueFrom mapping needed. The schema must still be set explicitly.
   - name: LAKEBASE_SCHEMA
-    value: "ontobricks_demo_09_registry_sc"
+    value: "ontobricks_registry"
   - name: LAKEBASE_PROJECT
-    value: "ontobricks-demo-09-registry"
+    value: "ontobricks"
   - name: LAKEBASE_DATABASE
-    value: "ontobricks_demo_09_registry_db"
+    value: "ontobricks_registry"
   - name: LAKEBASE_BRANCH
     value: "production"
 
