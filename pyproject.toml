@@ -44,6 +44,7 @@ dependencies = [
     "neo4j>=5.0",
     "python-dotenv>=1.2.2",
     "requests>=2.33.0",
+    "httpx>=0.25.0",
     # strawberry-graphql>=0.327.2:
     #   GHSA-pfvf-fwfp-25mp (CVE-2026-107728)  sync permission checks treat
     #     an awaitable authorization result as truthy (fixed in 0.326.1)
